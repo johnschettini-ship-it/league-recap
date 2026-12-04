@@ -4,7 +4,7 @@
 set -euo pipefail
 M="${NEWSREEL_MODELS:-$HOME/.cache/newsreel}"
 mkdir -p "$M/kokoro" "$M/whisper"
-pip install -q kokoro-onnx sherpa-onnx numpy
+python3 -m pip install -q kokoro-onnx sherpa-onnx numpy
 K=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   [ -s "$M/kokoro/$f" ] || curl -fsSL -o "$M/kokoro/$f" "$K/$f"
