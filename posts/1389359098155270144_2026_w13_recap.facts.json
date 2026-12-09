@@ -1,0 +1,1594 @@
+{
+ "league": "Coozeball ",
+ "season": "2026",
+ "week": 13,
+ "teams": 12,
+ "playoff_week_start": 15,
+ "results": [
+  {
+   "winner": "Timoteo",
+   "winner_pts": 127.9,
+   "loser": "Perkis System",
+   "loser_pts": 111.38,
+   "margin": 16.52,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "Pat Bryant",
+      "slot": "FLEX",
+      "pts": 27.5
+     },
+     {
+      "player": "Matthew Golden",
+      "slot": "WR",
+      "pts": 22.6
+     }
+    ],
+    "dud": {
+     "player": "George Pickens",
+     "slot": "WR",
+     "pts": 3.8
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Justin Jefferson",
+      "slot": "WR",
+      "pts": 34.4
+     },
+     {
+      "player": "Kirk Cousins",
+      "slot": "QB",
+      "pts": 21.68
+     }
+    ],
+    "dud": {
+     "player": "Cooper Kupp",
+     "slot": "WR",
+     "pts": 1.7
+    }
+   },
+   "winner_record": "8-5",
+   "winner_rank": 4,
+   "winner_streak": "W5",
+   "winner_prev_rank": 7,
+   "loser_record": "5-8",
+   "loser_rank": 10,
+   "loser_streak": "L1",
+   "loser_prev_rank": 9
+  },
+  {
+   "winner": "Dumpsterfire007",
+   "winner_pts": 87.9,
+   "loser": "haze4daze",
+   "loser_pts": 79.12,
+   "margin": 8.78,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "Cam Ward",
+      "slot": "QB",
+      "pts": 26.1
+     },
+     {
+      "player": "Zach Charbonnet",
+      "slot": "RB",
+      "pts": 25.5
+     }
+    ],
+    "dud": {
+     "player": "Tee Higgins",
+     "slot": "WR",
+     "pts": 0.0
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Will Reichard",
+      "slot": "K",
+      "pts": 14.7
+     },
+     {
+      "player": "Dalton Kincaid",
+      "slot": "TE",
+      "pts": 12.1
+     }
+    ],
+    "dud": {
+     "player": "Chris Rodriguez Jr.",
+     "slot": "FLEX",
+     "pts": 2.7
+    }
+   },
+   "winner_record": "8-5",
+   "winner_rank": 5,
+   "winner_streak": "W2",
+   "winner_prev_rank": 6,
+   "loser_record": "7-6",
+   "loser_rank": 6,
+   "loser_streak": "L1",
+   "loser_prev_rank": 2
+  },
+  {
+   "winner": "LochNessa",
+   "winner_pts": 111.22,
+   "loser": "The Mystery Manager",
+   "loser_pts": 95.04,
+   "margin": 16.18,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "Carnell Tate",
+      "slot": "WR",
+      "pts": 27.7
+     },
+     {
+      "player": "Christian McCaffrey",
+      "slot": "RB",
+      "pts": 22.3
+     }
+    ],
+    "dud": {
+     "player": "Chris Olave",
+     "slot": "WR",
+     "pts": 1.4
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Ja'Marr Chase",
+      "slot": "WR",
+      "pts": 23.2
+     },
+     {
+      "player": "Josh Downs",
+      "slot": "WR",
+      "pts": 12.6
+     }
+    ],
+    "dud": {
+     "player": "Josh Cameron",
+     "slot": "FLEX",
+     "pts": 2.5
+    }
+   },
+   "winner_record": "6-7",
+   "winner_rank": 9,
+   "winner_streak": "W1",
+   "winner_prev_rank": 10,
+   "loser_record": "8-5",
+   "loser_rank": 1,
+   "loser_streak": "L1",
+   "loser_prev_rank": 1
+  },
+  {
+   "winner": "CaptainFalcon14",
+   "winner_pts": 89.94,
+   "loser": "Sunnyvale Green Bastards",
+   "loser_pts": 89.06,
+   "margin": 0.88,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "Saquon Barkley",
+      "slot": "RB",
+      "pts": 23.3
+     },
+     {
+      "player": "AJ Barner",
+      "slot": "TE",
+      "pts": 16.1
+     }
+    ],
+    "dud": {
+     "player": "Malik Washington",
+     "slot": "WR",
+     "pts": 0.0
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Jahmyr Gibbs",
+      "slot": "RB",
+      "pts": 21.0
+     },
+     {
+      "player": "Drake London",
+      "slot": "WR",
+      "pts": 18.8
+     }
+    ],
+    "dud": {
+     "player": "Jadarian Price",
+     "slot": "FLEX",
+     "pts": 0.0
+    }
+   },
+   "winner_record": "5-8",
+   "winner_rank": 11,
+   "winner_streak": "W1",
+   "winner_prev_rank": 11,
+   "loser_record": "2-11",
+   "loser_rank": 12,
+   "loser_streak": "L7",
+   "loser_prev_rank": 12,
+   "loser_bench_crime": {
+    "manager": "Sunnyvale Green Bastards",
+    "benched": "Keenan Allen",
+    "benched_pts": 19.4,
+    "started": "Jadarian Price",
+    "started_pts": 0.0,
+    "slot": "FLEX",
+    "gap": 19.4
+   }
+  },
+  {
+   "winner": "foe",
+   "winner_pts": 123.18,
+   "loser": "The Carebear Necessities",
+   "loser_pts": 72.96,
+   "margin": 50.22,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "Josh Allen",
+      "slot": "QB",
+      "pts": 21.68
+     },
+     {
+      "player": "Tyler Allgeier",
+      "slot": "RB",
+      "pts": 21.3
+     }
+    ],
+    "dud": {
+     "player": "Denzel Boston",
+     "slot": "WR",
+     "pts": 2.4
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Jordan Love",
+      "slot": "QB",
+      "pts": 23.76
+     },
+     {
+      "player": "Blake Corum",
+      "slot": "RB",
+      "pts": 12.0
+     }
+    ],
+    "dud": {
+     "player": "Courtland Sutton",
+     "slot": "WR",
+     "pts": 0.0
+    }
+   },
+   "winner_record": "8-5",
+   "winner_rank": 3,
+   "winner_streak": "W1",
+   "winner_prev_rank": 5,
+   "loser_record": "7-6",
+   "loser_rank": 7,
+   "loser_streak": "L3",
+   "loser_prev_rank": 3,
+   "winner_bench_crime": {
+    "manager": "foe",
+    "benched": "Jakobi Meyers",
+    "benched_pts": 12.8,
+    "started": "Denzel Boston",
+    "started_pts": 2.4,
+    "slot": "WR",
+    "gap": 10.4
+   }
+  },
+  {
+   "winner": "ArtistFormerlyKnownAs",
+   "winner_pts": 128.4,
+   "loser": "GioMeow",
+   "loser_pts": 124.22,
+   "margin": 4.18,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "Rome Odunze",
+      "slot": "WR",
+      "pts": 27.4
+     },
+     {
+      "player": "Tetairoa McMillan",
+      "slot": "WR",
+      "pts": 19.9
+     }
+    ],
+    "dud": {
+     "player": "Jayden Daniels",
+     "slot": "QB",
+     "pts": 0.4
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Kenneth Walker III",
+      "slot": "RB",
+      "pts": 17.5
+     },
+     {
+      "player": "Khalil Shakir",
+      "slot": "WR",
+      "pts": 17.5
+     }
+    ],
+    "dud": {
+     "player": "Luther Burden III",
+     "slot": "WR",
+     "pts": 6.0
+    }
+   },
+   "winner_record": "8-5",
+   "winner_rank": 2,
+   "winner_streak": "W3",
+   "winner_prev_rank": 4,
+   "loser_record": "6-7",
+   "loser_rank": 8,
+   "loser_streak": "L3",
+   "loser_prev_rank": 8,
+   "loser_bench_crime": {
+    "manager": "GioMeow",
+    "benched": "Brock Purdy",
+    "benched_pts": 29.32,
+    "started": "Jared Goff",
+    "started_pts": 15.32,
+    "slot": "QB",
+    "gap": 14.0
+   }
+  }
+ ],
+ "high": {
+  "manager": "ArtistFormerlyKnownAs",
+  "pts": 128.4
+ },
+ "low": {
+  "manager": "The Carebear Necessities",
+  "pts": 72.96
+ },
+ "closest": {
+  "winner": "CaptainFalcon14",
+  "winner_pts": 89.94,
+  "loser": "Sunnyvale Green Bastards",
+  "loser_pts": 89.06,
+  "margin": 0.88,
+  "tie": false,
+  "winner_lineup": {
+   "stars": [
+    {
+     "player": "Saquon Barkley",
+     "slot": "RB",
+     "pts": 23.3
+    },
+    {
+     "player": "AJ Barner",
+     "slot": "TE",
+     "pts": 16.1
+    }
+   ],
+   "dud": {
+    "player": "Malik Washington",
+    "slot": "WR",
+    "pts": 0.0
+   }
+  },
+  "loser_lineup": {
+   "stars": [
+    {
+     "player": "Jahmyr Gibbs",
+     "slot": "RB",
+     "pts": 21.0
+    },
+    {
+     "player": "Drake London",
+     "slot": "WR",
+     "pts": 18.8
+    }
+   ],
+   "dud": {
+    "player": "Jadarian Price",
+    "slot": "FLEX",
+    "pts": 0.0
+   }
+  },
+  "winner_record": "5-8",
+  "winner_rank": 11,
+  "winner_streak": "W1",
+  "winner_prev_rank": 11,
+  "loser_record": "2-11",
+  "loser_rank": 12,
+  "loser_streak": "L7",
+  "loser_prev_rank": 12,
+  "loser_bench_crime": {
+   "manager": "Sunnyvale Green Bastards",
+   "benched": "Keenan Allen",
+   "benched_pts": 19.4,
+   "started": "Jadarian Price",
+   "started_pts": 0.0,
+   "slot": "FLEX",
+   "gap": 19.4
+  }
+ },
+ "blowout": {
+  "winner": "foe",
+  "winner_pts": 123.18,
+  "loser": "The Carebear Necessities",
+  "loser_pts": 72.96,
+  "margin": 50.22,
+  "tie": false,
+  "winner_lineup": {
+   "stars": [
+    {
+     "player": "Josh Allen",
+     "slot": "QB",
+     "pts": 21.68
+    },
+    {
+     "player": "Tyler Allgeier",
+     "slot": "RB",
+     "pts": 21.3
+    }
+   ],
+   "dud": {
+    "player": "Denzel Boston",
+    "slot": "WR",
+    "pts": 2.4
+   }
+  },
+  "loser_lineup": {
+   "stars": [
+    {
+     "player": "Jordan Love",
+     "slot": "QB",
+     "pts": 23.76
+    },
+    {
+     "player": "Blake Corum",
+     "slot": "RB",
+     "pts": 12.0
+    }
+   ],
+   "dud": {
+    "player": "Courtland Sutton",
+    "slot": "WR",
+    "pts": 0.0
+   }
+  },
+  "winner_record": "8-5",
+  "winner_rank": 3,
+  "winner_streak": "W1",
+  "winner_prev_rank": 5,
+  "loser_record": "7-6",
+  "loser_rank": 7,
+  "loser_streak": "L3",
+  "loser_prev_rank": 3,
+  "winner_bench_crime": {
+   "manager": "foe",
+   "benched": "Jakobi Meyers",
+   "benched_pts": 12.8,
+   "started": "Denzel Boston",
+   "started_pts": 2.4,
+   "slot": "WR",
+   "gap": 10.4
+  }
+ },
+ "bench_crimes": [
+  {
+   "manager": "Sunnyvale Green Bastards",
+   "benched": "Keenan Allen",
+   "benched_pts": 19.4,
+   "started": "Jadarian Price",
+   "started_pts": 0.0,
+   "slot": "FLEX",
+   "gap": 19.4
+  },
+  {
+   "manager": "GioMeow",
+   "benched": "Brock Purdy",
+   "benched_pts": 29.32,
+   "started": "Jared Goff",
+   "started_pts": 15.32,
+   "slot": "QB",
+   "gap": 14.0
+  },
+  {
+   "manager": "foe",
+   "benched": "Jakobi Meyers",
+   "benched_pts": 12.8,
+   "started": "Denzel Boston",
+   "started_pts": 2.4,
+   "slot": "WR",
+   "gap": 10.4
+  }
+ ],
+ "most_bench_pts": {
+  "manager": "GioMeow",
+  "bench_pts": 57.94
+ },
+ "empty_slots": [],
+ "booms": [
+  {
+   "player": "Justin Jefferson",
+   "pts": 34.4,
+   "manager": "Perkis System"
+  },
+  {
+   "player": "Carnell Tate",
+   "pts": 27.7,
+   "manager": "LochNessa"
+  },
+  {
+   "player": "Pat Bryant",
+   "pts": 27.5,
+   "manager": "Timoteo"
+  }
+ ],
+ "busts": [
+  {
+   "player": "Courtland Sutton",
+   "pts": 0.0,
+   "manager": "The Carebear Necessities"
+  },
+  {
+   "player": "Malik Washington",
+   "pts": 0.0,
+   "manager": "CaptainFalcon14"
+  },
+  {
+   "player": "Jadarian Price",
+   "pts": 0.0,
+   "manager": "Sunnyvale Green Bastards"
+  }
+ ],
+ "adds": [
+  {
+   "manager": "Timoteo",
+   "player": "Marvin Harrison Jr.",
+   "via": "waiver"
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Xavier Restrepo",
+   "via": "waiver"
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Omar Cooper Jr.",
+   "via": "waiver",
+   "pts_this_week": 0.0
+  },
+  {
+   "manager": "haze4daze",
+   "player": "Bryce Young",
+   "via": "waiver"
+  },
+  {
+   "manager": "The Mystery Manager",
+   "player": "Sione Vaki",
+   "via": "waiver"
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Jerry Jeudy",
+   "via": "free_agent",
+   "pts_this_week": 8.2
+  },
+  {
+   "manager": "Timoteo",
+   "player": "Devin Singletary",
+   "via": "free_agent",
+   "pts_this_week": 10.2
+  },
+  {
+   "manager": "Dumpsterfire007",
+   "player": "Brandon Aiyuk",
+   "via": "free_agent",
+   "pts_this_week": 0.0
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Joe Milton",
+   "via": "free_agent",
+   "pts_this_week": 9.8
+  },
+  {
+   "manager": "The Mystery Manager",
+   "player": "Tyler Bass",
+   "via": "free_agent",
+   "pts_this_week": 7.9
+  },
+  {
+   "manager": "CaptainFalcon14",
+   "player": "AJ Barner",
+   "via": "free_agent",
+   "pts_this_week": 16.1
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Tre' Harris",
+   "via": "free_agent",
+   "pts_this_week": 1.9
+  },
+  {
+   "manager": "Dumpsterfire007",
+   "player": "Jerry Jeudy",
+   "via": "free_agent"
+  },
+  {
+   "manager": "Dumpsterfire007",
+   "player": "Romeo Doubs",
+   "via": "free_agent",
+   "pts_this_week": 3.4
+  },
+  {
+   "manager": "Dumpsterfire007",
+   "player": "Malachi Fields",
+   "via": "free_agent",
+   "pts_this_week": 3.4
+  },
+  {
+   "manager": "Dumpsterfire007",
+   "player": "Brandon McManus",
+   "via": "free_agent",
+   "pts_this_week": 3.2
+  },
+  {
+   "manager": "Sunnyvale Green Bastards",
+   "player": "Jordan Addison",
+   "via": "free_agent",
+   "pts_this_week": 4.1
+  }
+ ],
+ "drops": [
+  {
+   "manager": "Timoteo",
+   "player": "Seth McGowan"
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Tre' Harris"
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Ryan Flournoy"
+  },
+  {
+   "manager": "haze4daze",
+   "player": "Chris Rodriguez Jr."
+  },
+  {
+   "manager": "The Mystery Manager",
+   "player": "Tank Dell"
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Michael Pittman Jr."
+  },
+  {
+   "manager": "Timoteo",
+   "player": "Darren Waller"
+  },
+  {
+   "manager": "GioMeow",
+   "player": "Chimere Dike"
+  },
+  {
+   "manager": "Dumpsterfire007",
+   "player": "Jerry Jeudy"
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Aaron Rodgers"
+  },
+  {
+   "manager": "The Mystery Manager",
+   "player": "Matt Gay"
+  },
+  {
+   "manager": "CaptainFalcon14",
+   "player": "Lamar Jackson"
+  },
+  {
+   "manager": "The Carebear Necessities",
+   "player": "Xavier Hutchinson"
+  },
+  {
+   "manager": "Dumpsterfire007",
+   "player": "Germie Bernard"
+  },
+  {
+   "manager": "Dumpsterfire007",
+   "player": "Omar Cooper Jr."
+  },
+  {
+   "manager": "Dumpsterfire007",
+   "player": "Fernando Mendoza"
+  },
+  {
+   "manager": "Sunnyvale Green Bastards",
+   "player": "Zonovan Knight"
+  }
+ ],
+ "trades": [],
+ "got_away": null,
+ "faab_budget": null,
+ "standings": [
+  {
+   "rank": 1,
+   "manager": "The Mystery Manager",
+   "record": "8-5",
+   "pf": 1577.9,
+   "streak": "L1",
+   "prev_rank": 1
+  },
+  {
+   "rank": 2,
+   "manager": "ArtistFormerlyKnownAs",
+   "record": "8-5",
+   "pf": 1570.24,
+   "streak": "W3",
+   "prev_rank": 4
+  },
+  {
+   "rank": 3,
+   "manager": "foe",
+   "record": "8-5",
+   "pf": 1556.44,
+   "streak": "W1",
+   "prev_rank": 5
+  },
+  {
+   "rank": 4,
+   "manager": "Timoteo",
+   "record": "8-5",
+   "pf": 1480.42,
+   "streak": "W5",
+   "prev_rank": 7
+  },
+  {
+   "rank": 5,
+   "manager": "Dumpsterfire007",
+   "record": "8-5",
+   "pf": 1475.96,
+   "streak": "W2",
+   "prev_rank": 6
+  },
+  {
+   "rank": 6,
+   "manager": "haze4daze",
+   "record": "7-6",
+   "pf": 1593.52,
+   "streak": "L1",
+   "prev_rank": 2
+  },
+  {
+   "rank": 7,
+   "manager": "The Carebear Necessities",
+   "record": "7-6",
+   "pf": 1569.86,
+   "streak": "L3",
+   "prev_rank": 3
+  },
+  {
+   "rank": 8,
+   "manager": "GioMeow",
+   "record": "6-7",
+   "pf": 1589.24,
+   "streak": "L3",
+   "prev_rank": 8
+  },
+  {
+   "rank": 9,
+   "manager": "LochNessa",
+   "record": "6-7",
+   "pf": 1413.0,
+   "streak": "W1",
+   "prev_rank": 10
+  },
+  {
+   "rank": 10,
+   "manager": "Perkis System",
+   "record": "5-8",
+   "pf": 1424.86,
+   "streak": "L1",
+   "prev_rank": 9
+  },
+  {
+   "rank": 11,
+   "manager": "CaptainFalcon14",
+   "record": "5-8",
+   "pf": 1179.66,
+   "streak": "W1",
+   "prev_rank": 11
+  },
+  {
+   "rank": 12,
+   "manager": "Sunnyvale Green Bastards",
+   "record": "2-11",
+   "pf": 1390.36,
+   "streak": "L7",
+   "prev_rank": 12
+  }
+ ],
+ "movers": [
+  {
+   "rank": 2,
+   "manager": "ArtistFormerlyKnownAs",
+   "record": "8-5",
+   "pf": 1570.24,
+   "streak": "W3",
+   "prev_rank": 4
+  },
+  {
+   "rank": 3,
+   "manager": "foe",
+   "record": "8-5",
+   "pf": 1556.44,
+   "streak": "W1",
+   "prev_rank": 5
+  },
+  {
+   "rank": 4,
+   "manager": "Timoteo",
+   "record": "8-5",
+   "pf": 1480.42,
+   "streak": "W5",
+   "prev_rank": 7
+  },
+  {
+   "rank": 6,
+   "manager": "haze4daze",
+   "record": "7-6",
+   "pf": 1593.52,
+   "streak": "L1",
+   "prev_rank": 2
+  },
+  {
+   "rank": 7,
+   "manager": "The Carebear Necessities",
+   "record": "7-6",
+   "pf": 1569.86,
+   "streak": "L3",
+   "prev_rank": 3
+  }
+ ],
+ "upsets": [
+  {
+   "winner": "Dumpsterfire007",
+   "winner_prev_rank": 6,
+   "loser": "haze4daze",
+   "loser_prev_rank": 2
+  },
+  {
+   "winner": "LochNessa",
+   "winner_prev_rank": 10,
+   "loser": "The Mystery Manager",
+   "loser_prev_rank": 1
+  }
+ ],
+ "power_rankings": [
+  {
+   "power_rank": 1,
+   "manager": "ArtistFormerlyKnownAs",
+   "record": "8-5",
+   "all_play": "87-56",
+   "last3_all_play": "28-5",
+   "power_score": 72.5,
+   "pf": 1570.24,
+   "pa": 1602.62,
+   "luck": 0.1,
+   "prev_power_rank": 2
+  },
+  {
+   "power_rank": 2,
+   "manager": "haze4daze",
+   "record": "7-6",
+   "all_play": "92-51",
+   "last3_all_play": "21-12",
+   "power_score": 69.5,
+   "pf": 1593.52,
+   "pa": 1428.04,
+   "luck": -1.4,
+   "prev_power_rank": 1
+  },
+  {
+   "power_rank": 3,
+   "manager": "foe",
+   "record": "8-5",
+   "all_play": "88-55",
+   "last3_all_play": "18-15",
+   "power_score": 65.2,
+   "pf": 1556.44,
+   "pa": 1364.04,
+   "luck": 0.0,
+   "prev_power_rank": 4
+  },
+  {
+   "power_rank": 4,
+   "manager": "GioMeow",
+   "record": "6-7",
+   "all_play": "86-57",
+   "last3_all_play": "15-18",
+   "power_score": 62.4,
+   "pf": 1589.24,
+   "pa": 1595.78,
+   "luck": -1.8,
+   "prev_power_rank": 5
+  },
+  {
+   "power_rank": 5,
+   "manager": "Timoteo",
+   "record": "8-5",
+   "all_play": "71-72",
+   "last3_all_play": "21-12",
+   "power_score": 59.6,
+   "pf": 1480.42,
+   "pa": 1460.8,
+   "luck": 1.5,
+   "prev_power_rank": 8
+  },
+  {
+   "power_rank": 6,
+   "manager": "The Mystery Manager",
+   "record": "8-5",
+   "all_play": "80-63",
+   "last3_all_play": "12-21",
+   "power_score": 57.5,
+   "pf": 1577.9,
+   "pa": 1419.82,
+   "luck": 0.7,
+   "prev_power_rank": 3
+  },
+  {
+   "power_rank": 7,
+   "manager": "Dumpsterfire007",
+   "record": "8-5",
+   "all_play": "73-70",
+   "last3_all_play": "16-17",
+   "power_score": 56.6,
+   "pf": 1475.96,
+   "pa": 1356.92,
+   "luck": 1.4,
+   "prev_power_rank": 7
+  },
+  {
+   "power_rank": 8,
+   "manager": "LochNessa",
+   "record": "6-7",
+   "all_play": "62-81",
+   "last3_all_play": "21-12",
+   "power_score": 55.2,
+   "pf": 1413.0,
+   "pa": 1430.18,
+   "luck": 0.4,
+   "prev_power_rank": 9
+  },
+  {
+   "power_rank": 9,
+   "manager": "Perkis System",
+   "record": "5-8",
+   "all_play": "61-82",
+   "last3_all_play": "19-14",
+   "power_score": 53.4,
+   "pf": 1424.86,
+   "pa": 1541.4,
+   "luck": -0.5,
+   "prev_power_rank": 11
+  },
+  {
+   "power_rank": 10,
+   "manager": "The Carebear Necessities",
+   "record": "7-6",
+   "all_play": "75-68",
+   "last3_all_play": "6-27",
+   "power_score": 50.8,
+   "pf": 1569.86,
+   "pa": 1554.44,
+   "luck": 0.2,
+   "prev_power_rank": 6
+  },
+  {
+   "power_rank": 11,
+   "manager": "Sunnyvale Green Bastards",
+   "record": "2-11",
+   "all_play": "56-87",
+   "last3_all_play": "13-20",
+   "power_score": 46.4,
+   "pf": 1390.36,
+   "pa": 1662.54,
+   "luck": -3.1,
+   "prev_power_rank": 10
+  },
+  {
+   "power_rank": 12,
+   "manager": "CaptainFalcon14",
+   "record": "5-8",
+   "all_play": "27-116",
+   "last3_all_play": "8-25",
+   "power_score": 28.5,
+   "pf": 1179.66,
+   "pa": 1404.88,
+   "luck": 2.5,
+   "prev_power_rank": 12
+  }
+ ],
+ "next_week_card": [
+  {
+   "billing": "Main Event",
+   "week": 14,
+   "a": {
+    "manager": "ArtistFormerlyKnownAs",
+    "record": "8-5",
+    "rank": 2,
+    "streak": "W3",
+    "power_rank": 1,
+    "pf": 1570.24
+   },
+   "b": {
+    "manager": "Timoteo",
+    "record": "8-5",
+    "rank": 4,
+    "streak": "W5",
+    "power_rank": 5,
+    "pf": 1480.42,
+    "starters_on_bye": [
+     "George Pickens"
+    ]
+   },
+   "head_to_head": [
+    {
+     "week": 3,
+     "winner": "Timoteo",
+     "score": "129.14-115.46"
+    }
+   ],
+   "odds": {
+    "favorite": "ArtistFormerlyKnownAs",
+    "favorite_pct": 63,
+    "underdog": "Timoteo",
+    "underdog_pct": 37,
+    "line": 11.5
+   }
+  },
+  {
+   "billing": "Co-Main Event",
+   "week": 14,
+   "a": {
+    "manager": "The Mystery Manager",
+    "record": "8-5",
+    "rank": 1,
+    "streak": "L1",
+    "power_rank": 6,
+    "pf": 1577.9
+   },
+   "b": {
+    "manager": "Dumpsterfire007",
+    "record": "8-5",
+    "rank": 5,
+    "streak": "W2",
+    "power_rank": 7,
+    "pf": 1475.96,
+    "starters_on_bye": [
+     "Trey McBride"
+    ]
+   },
+   "head_to_head": [
+    {
+     "week": 3,
+     "winner": "The Mystery Manager",
+     "score": "115.18-112.04"
+    }
+   ],
+   "odds": {
+    "favorite": "The Mystery Manager",
+    "favorite_pct": 67,
+    "underdog": "Dumpsterfire007",
+    "underdog_pct": 33,
+    "line": 14.5
+   }
+  },
+  {
+   "billing": "Basement Bowl",
+   "week": 14,
+   "a": {
+    "manager": "LochNessa",
+    "record": "6-7",
+    "rank": 9,
+    "streak": "W1",
+    "power_rank": 8,
+    "pf": 1413.0
+   },
+   "b": {
+    "manager": "Sunnyvale Green Bastards",
+    "record": "2-11",
+    "rank": 12,
+    "streak": "L7",
+    "power_rank": 11,
+    "pf": 1390.36
+   },
+   "head_to_head": [
+    {
+     "week": 3,
+     "winner": "Sunnyvale Green Bastards",
+     "score": "155.38-102.44"
+    }
+   ],
+   "odds": {
+    "favorite": "LochNessa",
+    "favorite_pct": 52,
+    "underdog": "Sunnyvale Green Bastards",
+    "underdog_pct": 48,
+    "line": 1.5
+   }
+  }
+ ],
+ "next_week_others": [
+  {
+   "week": 14,
+   "a": {
+    "manager": "haze4daze",
+    "record": "7-6",
+    "rank": 6,
+    "streak": "L1",
+    "power_rank": 2,
+    "pf": 1593.52,
+    "starters_on_bye": [
+     "Dak Prescott"
+    ]
+   },
+   "b": {
+    "manager": "The Carebear Necessities",
+    "record": "7-6",
+    "rank": 7,
+    "streak": "L3",
+    "power_rank": 10,
+    "pf": 1569.86,
+    "starters_on_bye": [
+     "Javonte Williams"
+    ]
+   },
+   "odds": {
+    "favorite": "haze4daze",
+    "favorite_pct": 58,
+    "underdog": "The Carebear Necessities",
+    "underdog_pct": 42,
+    "line": 6.5
+   }
+  },
+  {
+   "week": 14,
+   "a": {
+    "manager": "foe",
+    "record": "8-5",
+    "rank": 3,
+    "streak": "W1",
+    "power_rank": 3,
+    "pf": 1556.44,
+    "starters_on_bye": [
+     "Brandon Aubrey"
+    ]
+   },
+   "b": {
+    "manager": "Perkis System",
+    "record": "5-8",
+    "rank": 10,
+    "streak": "L1",
+    "power_rank": 9,
+    "pf": 1424.86,
+    "starters_on_bye": [
+     "CeeDee Lamb"
+    ]
+   },
+   "odds": {
+    "favorite": "foe",
+    "favorite_pct": 63,
+    "underdog": "Perkis System",
+    "underdog_pct": 37,
+    "line": 11.0
+   }
+  },
+  {
+   "week": 14,
+   "a": {
+    "manager": "GioMeow",
+    "record": "6-7",
+    "rank": 8,
+    "streak": "L3",
+    "power_rank": 4,
+    "pf": 1589.24
+   },
+   "b": {
+    "manager": "CaptainFalcon14",
+    "record": "5-8",
+    "rank": 11,
+    "streak": "W1",
+    "power_rank": 12,
+    "pf": 1179.66
+   },
+   "odds": {
+    "favorite": "GioMeow",
+    "favorite_pct": 78,
+    "underdog": "CaptainFalcon14",
+    "underdog_pct": 22,
+    "line": 25.5
+   }
+  }
+ ],
+ "awards": {
+  "boom": {
+   "player": "Justin Jefferson",
+   "pts": 34.4,
+   "manager": "Perkis System"
+  },
+  "dud": {
+   "player": "Courtland Sutton",
+   "pts": 0.0,
+   "manager": "The Carebear Necessities"
+  },
+  "bench_crime": {
+   "manager": "Sunnyvale Green Bastards",
+   "benched": "Keenan Allen",
+   "benched_pts": 19.4,
+   "started": "Jadarian Price",
+   "started_pts": 0.0,
+   "slot": "FLEX",
+   "gap": 19.4
+  },
+  "most_active": {
+   "manager": "The Carebear Necessities",
+   "moves": 5
+  }
+ },
+ "lore": {
+  "season_high": {
+   "manager": "The Mystery Manager",
+   "pts": 188.48,
+   "week": 8
+  },
+  "season_low": {
+   "manager": "CaptainFalcon14",
+   "pts": 60.6,
+   "week": 8
+  },
+  "luckiest": {
+   "power_rank": 12,
+   "manager": "CaptainFalcon14",
+   "record": "5-8",
+   "all_play": "27-116",
+   "last3_all_play": "8-25",
+   "power_score": 28.5,
+   "pf": 1179.66,
+   "pa": 1404.88,
+   "luck": 2.5,
+   "prev_power_rank": 12
+  },
+  "unluckiest": {
+   "power_rank": 11,
+   "manager": "Sunnyvale Green Bastards",
+   "record": "2-11",
+   "all_play": "56-87",
+   "last3_all_play": "13-20",
+   "power_score": 46.4,
+   "pf": 1390.36,
+   "pa": 1662.54,
+   "luck": -3.1,
+   "prev_power_rank": 10
+  },
+  "schedule_victim": {
+   "power_rank": 11,
+   "manager": "Sunnyvale Green Bastards",
+   "record": "2-11",
+   "all_play": "56-87",
+   "last3_all_play": "13-20",
+   "power_score": 46.4,
+   "pf": 1390.36,
+   "pa": 1662.54,
+   "luck": -3.1,
+   "prev_power_rank": 10
+  },
+  "hot_streak": {
+   "manager": "Timoteo",
+   "streak": "W5"
+  },
+  "cold_streak": {
+   "manager": "Sunnyvale Green Bastards",
+   "streak": "L7"
+  }
+ },
+ "playoff_teams": 6,
+ "playoff_race": {
+  "weeks_left": 1,
+  "playoff_teams": 6,
+  "in": [
+   "The Mystery Manager",
+   "ArtistFormerlyKnownAs",
+   "foe",
+   "Timoteo",
+   "Dumpsterfire007",
+   "haze4daze"
+  ],
+  "bubble": [
+   {
+    "manager": "Dumpsterfire007",
+    "record": "8-5",
+    "rank": 5
+   },
+   {
+    "manager": "haze4daze",
+    "record": "7-6",
+    "rank": 6
+   },
+   {
+    "manager": "The Carebear Necessities",
+    "record": "7-6",
+    "rank": 7
+   },
+   {
+    "manager": "GioMeow",
+    "record": "6-7",
+    "rank": 8
+   }
+  ]
+ },
+ "bracket": [
+  {
+   "round": 1,
+   "a": "Timoteo",
+   "b": "Dumpsterfire007",
+   "winner": null,
+   "place": null
+  },
+  {
+   "round": 1,
+   "a": "haze4daze",
+   "b": "foe",
+   "winner": null,
+   "place": null
+  },
+  {
+   "round": 2,
+   "a": "The Mystery Manager",
+   "b": null,
+   "winner": null,
+   "place": null
+  },
+  {
+   "round": 2,
+   "a": "ArtistFormerlyKnownAs",
+   "b": null,
+   "winner": null,
+   "place": null
+  },
+  {
+   "round": 2,
+   "a": null,
+   "b": null,
+   "winner": null,
+   "place": 5
+  },
+  {
+   "round": 3,
+   "a": null,
+   "b": null,
+   "winner": null,
+   "place": 1
+  },
+  {
+   "round": 3,
+   "a": null,
+   "b": null,
+   "winner": null,
+   "place": 3
+  }
+ ],
+ "champion": null,
+ "last_strip_poses": [
+  "bench",
+  "trophy",
+  "sweat"
+ ],
+ "edition_date": "2026-12-09",
+ "edition": {
+  "theme": "snow",
+  "label": "Winter Edition",
+  "playoff": {
+   "phase": "race",
+   "weeks_left": 1,
+   "playoff_teams": 6,
+   "starts": 15,
+   "label": "Playoff Race: 1 Week Left"
+  }
+ },
+ "used_pun_names": [
+  "A Hazy Shade of Victory",
+  "Aaron Jones Beach",
+  "All You Need Is Love",
+  "ArtistFormerlyKnownAs drew a blank",
+  "ArtistFormerlyKnownAs sketched out the win",
+  "ArtistFormerlyKnownAs the Sketchy",
+  "Bare Necessities, Big Win",
+  "Beeline Robinson",
+  "Bench Press Release",
+  "Bhayshul Tuten-Khamun",
+  "Bo Nix Or Nothing",
+  "Bottomless Pitts",
+  "Bowers Bring Bear Hugs",
+  "Bowers Hug the Bears",
+  "Breece Hall Pass",
+  "Brock Purdy Penny",
+  "Brock Purdy Please",
+  "Bryce Young and Restless",
+  "Bryce Young Guns",
+  "Bucky Irving Place",
+  "Bucky Irving the Artist",
+  "Bucky Irving the Canvas",
+  "Burning slow, but still burning",
+  "Burrow Cracks the Case",
+  "Burrow Digs a Mystery",
+  "C.J. Stroud Sketchbook",
+  "C.J. Stroud Stuffing",
+  "Caleb Williamsport",
+  "Cam Ward Off the Bears",
+  "Canyon Sadiq",
+  "Captain Goes Down With the Ship",
+  "CaptainFalcon14 hit turbulence",
+  "CaptainFalcon14 never got off the runway",
+  "CaptainFalcon14 the Grounded",
+  "Carebear Necessities Hug The Spotlight",
+  "Carebears Bear Down",
+  "Carebears Rake In First as Mystery Unravels",
+  "Carebears Warren the Den",
+  "Cast Away Wilson",
+  "CeeDee Lamb Chop",
+  "CeeDee Lamb Roast",
+  "Chase Scene Ends at Second",
+  "Chris Olave Garden",
+  "Christian McCaffrey Café",
+  "Christian McCaffrey Carries On",
+  "Chuba Hubbard Cupboard",
+  "Chuba Hubbard Pie",
+  "covered the bare necessities and then some",
+  "D'Andre Swift Current",
+  "Dak Prescott Carves Up",
+  "Dak Prescott Dazzler",
+  "Davante Adams Family",
+  "Deebo Samuel Adams Sr.",
+  "Denzel Boston Tea Party",
+  "Derrick Henry Ford",
+  "DJ Moore Or Less",
+  "Drake London Fog",
+  "Drake Maye Be Right",
+  "Drake Maye Pole",
+  "Drake Mayeflower Sails On",
+  "Dumpster Dive Hits Bottom",
+  "Dumpsterfire007 doused",
+  "Dumpsterfire007 Stays Hot for Halloween",
+  "Dumpsterfire007 the Smoldering",
+  "Dumpsterfire007 went up in smoke",
+  "Eight Teams Tied, Nobody Wins Clean",
+  "Elementary, My Dear Watson",
+  "Falcon Flies by 0.4",
+  "Falcon Flies Into a Wall",
+  "Foe Faux Pas",
+  "foe made no friends",
+  "foe the Untouched",
+  "Formerly Known As Winners",
+  "Fox Hole Burrow",
+  "Geno Smith the Blacksmith",
+  "Germie Bernard Shaw",
+  "GioMeow Claws Past Nessa",
+  "GioMeow had its claws clipped",
+  "GioMeow lost its purr",
+  "GioMeow Takes the Cream",
+  "GioMeow the Lionhearted",
+  "Haze Clears The Foe",
+  "Haze Rolls In Heavy",
+  "Haze Steps on Timoteo",
+  "haze4daze Clears the Fog",
+  "haze4daze Hazes the Throne",
+  "haze4daze the Foggy",
+  "Heaven-Sent Godwin",
+  "Hocus Hockenson",
+  "Isaiah Likely Story",
+  "Ja'Marr Chase Scene",
+  "Jack's Smith-Njigba",
+  "Jahmyr Gibbs Away",
+  "Jahmyr Gibbs Giblets",
+  "Jahmyr Gibbs Me a Break",
+  "Jahmyr Gibbs Me Sunshine",
+  "Jake Bates Motel",
+  "James Cook Up a Storm",
+  "Jameson Williams Sour Mash",
+  "Javonte Williams Sonoma",
+  "Jayden Daniels Draws First",
+  "Jaylen Waddle Along",
+  "Jaylen Warren Peace",
+  "Joe Burrowing Owl",
+  "Jonah Coleman Cold Turkey",
+  "Jonathan Taylor Made Win",
+  "Josh Allen Hole Punch",
+  "Josh Allen Wrench",
+  "Josh Downs Under",
+  "Kenneth Walker Talkie",
+  "Kenneth Walker Texas Ranger",
+  "Kittle Heats The Kettle",
+  "Lamb Reboots the Perkis System",
+  "Lawrence of Sunnyvale",
+  "LochNessa came up for air",
+  "LochNessa made waves",
+  "LochNessa stayed out of sight",
+  "LochNessa Surfaces",
+  "LochNessa the Submerged",
+  "Mahomes Alone",
+  "Malik Nabers Knows",
+  "Matinee Golden",
+  "Matthew Golden Retriever",
+  "Matthew Staffordshire",
+  "Maye Day, Dumpster Fire Out",
+  "Myers Briggs the Floor",
+  "Parker Washington Monument",
+  "Patrick Mahomes Gravy Train",
+  "Perkis System crashed again",
+  "Perkis System perked up",
+  "Perkis System the Glitching",
+  "Pickens Up the Pieces",
+  "Puka Nacua Matata",
+  "Purdy Close Call",
+  "Purdy Darn Good",
+  "Rachaad White Flag",
+  "Rashee Rice Cake",
+  "Rhamondre Stevenson Treasure",
+  "Rivet and the Bench Warmers",
+  "Rivet Gets Benched",
+  "Rivet Gives Thanks",
+  "Rivet Leafs Through the Evidence",
+  "Rivet Plays It Close to the Vest",
+  "Rivet Rewires the Standings",
+  "Rivet Rust in Peace",
+  "Rivet Strouds the Bench",
+  "Romeo Doubs Down",
+  "Steelers Steel the Show",
+  "Sunnyvale Green Bastards the Ascendant",
+  "Tank Dell Tolls for the Manager",
+  "Tea Party Higgins",
+  "Tee Higgins Tournament",
+  "Tetairoa McMillan Dollar Bill",
+  "the Bastards did not look green with envy",
+  "The Carebear Necessities could not bear another bad slot",
+  "The Carebear Necessities the Cuddly",
+  "The fire is down to smoke",
+  "The mystery is solved, and nobody likes the ending",
+  "The Mystery Manager cracked the case",
+  "The Mystery Manager the Unmasked",
+  "Ties That Bind",
+  "Timoteo Takes Its Time",
+  "Timoteo the Mercurial",
+  "Timoteo's timing was off",
+  "Tony Pollard Tonic",
+  "Tough Enough Shough",
+  "Tre Tucker Takes Flight",
+  "Trevor Lawrence Welk",
+  "Walker Lets the Cat Out",
+  "Woody Marks the Spot",
+  "Zay Flowers Power"
+ ]
+}
