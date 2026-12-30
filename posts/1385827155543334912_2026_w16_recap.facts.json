@@ -1,0 +1,1076 @@
+{
+ "league": "Double Fist",
+ "season": "2026",
+ "week": 16,
+ "teams": 10,
+ "playoff_week_start": 15,
+ "results": [
+  {
+   "winner": "Washington Sentinels",
+   "winner_pts": 149.4,
+   "loser": "GioMeow",
+   "loser_pts": 138.04,
+   "margin": 11.36,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "Garrett Wilson",
+      "slot": "WR",
+      "pts": 25.6
+     },
+     {
+      "player": "Jahmyr Gibbs",
+      "slot": "RB",
+      "pts": 24.4
+     }
+    ],
+    "dud": {
+     "player": "Stefon Diggs",
+     "slot": "WR",
+     "pts": 1.7
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Jaxon Smith-Njigba",
+      "slot": "WR",
+      "pts": 27.2
+     },
+     {
+      "player": "Pat Bryant",
+      "slot": "WR",
+      "pts": 27.1
+     }
+    ],
+    "dud": {
+     "player": "Jaylen Warren",
+     "slot": "RB",
+     "pts": 4.1
+    }
+   },
+   "winner_record": "10-4",
+   "winner_rank": 1,
+   "winner_streak": "W4",
+   "loser_record": "10-4",
+   "loser_rank": 2,
+   "loser_streak": "W2",
+   "winner_bench_crime": {
+    "manager": "Washington Sentinels",
+    "benched": "Jakobi Meyers",
+    "benched_pts": 15.6,
+    "started": "Stefon Diggs",
+    "started_pts": 1.7,
+    "slot": "WR",
+    "gap": 13.9
+   },
+   "loser_bench_crime": {
+    "manager": "GioMeow",
+    "benched": "Dak Prescott",
+    "benched_pts": 21.88,
+    "started": "Brock Purdy",
+    "started_pts": 4.64,
+    "slot": "QB",
+    "gap": 17.24
+   }
+  },
+  {
+   "winner": "Dumpsterfire007",
+   "winner_pts": 127.04,
+   "loser": "Nfin3sol",
+   "loser_pts": 107.84,
+   "margin": 19.2,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "Jacory Croskey-Merritt",
+      "slot": "RB",
+      "pts": 21.2
+     },
+     {
+      "player": "Denzel Boston",
+      "slot": "WR",
+      "pts": 18.9
+     }
+    ],
+    "dud": {
+     "player": "Saquon Barkley",
+     "slot": "FLEX",
+     "pts": 0.0
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Josh Allen",
+      "slot": "QB",
+      "pts": 26.14
+     },
+     {
+      "player": "Tony Pollard",
+      "slot": "RB",
+      "pts": 20.5
+     }
+    ],
+    "dud": {
+     "player": "Mike Evans",
+     "slot": "WR",
+     "pts": 0.0
+    }
+   },
+   "winner_record": "5-9",
+   "winner_rank": 8,
+   "winner_streak": "L4",
+   "loser_record": "7-7",
+   "loser_rank": 6,
+   "loser_streak": "L1",
+   "winner_bench_crime": {
+    "manager": "Dumpsterfire007",
+    "benched": "Ollie Gordon II",
+    "benched_pts": 15.8,
+    "started": "Zach Charbonnet",
+    "started_pts": 0.0,
+    "slot": "RB",
+    "gap": 15.8
+   },
+   "loser_bench_crime": {
+    "manager": "Nfin3sol",
+    "benched": "Khalil Shakir",
+    "benched_pts": 23.3,
+    "started": "Mike Evans",
+    "started_pts": 0.0,
+    "slot": "WR",
+    "gap": 23.3
+   }
+  },
+  {
+   "winner": "Slavyslav",
+   "winner_pts": 133.0,
+   "loser": "ZZ2zZzZzZz2ZZ",
+   "loser_pts": 115.8,
+   "margin": 17.2,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "Cam Little",
+      "slot": "K",
+      "pts": 18.0
+     },
+     {
+      "player": "Jordan Love",
+      "slot": "QB",
+      "pts": 17.2
+     }
+    ],
+    "dud": {
+     "player": "Tommy Tremble",
+     "slot": "TE",
+     "pts": -0.1
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Sean Tucker",
+      "slot": "FLEX",
+      "pts": 21.9
+     },
+     {
+      "player": "Blake Corum",
+      "slot": "RB",
+      "pts": 15.5
+     }
+    ],
+    "dud": {
+     "player": "Trey McBride",
+     "slot": "TE",
+     "pts": 4.2
+    }
+   },
+   "winner_record": "9-5",
+   "winner_rank": 3,
+   "winner_streak": "W4",
+   "loser_record": "8-6",
+   "loser_rank": 4,
+   "loser_streak": "W3",
+   "winner_bench_crime": {
+    "manager": "Slavyslav",
+    "benched": "Justice Hill",
+    "benched_pts": 17.3,
+    "started": "Javonte Williams",
+    "started_pts": 5.9,
+    "slot": "RB",
+    "gap": 11.4
+   }
+  },
+  {
+   "winner": "The A-Gap A-Team",
+   "winner_pts": 145.56,
+   "loser": "CaptainFalcon14",
+   "loser_pts": 107.2,
+   "margin": 38.36,
+   "tie": false,
+   "winner_lineup": {
+    "stars": [
+     {
+      "player": "George Pickens",
+      "slot": "WR",
+      "pts": 31.3
+     },
+     {
+      "player": "Ashton Jeanty",
+      "slot": "RB",
+      "pts": 25.7
+     }
+    ],
+    "dud": {
+     "player": "Adonai Mitchell",
+     "slot": "FLEX",
+     "pts": 0.0
+    }
+   },
+   "loser_lineup": {
+    "stars": [
+     {
+      "player": "Isaiah Likely",
+      "slot": "TE",
+      "pts": 22.6
+     },
+     {
+      "player": "Kenneth Walker III",
+      "slot": "RB",
+      "pts": 17.1
+     }
+    ],
+    "dud": {
+     "player": "Parker Washington",
+     "slot": "FLEX",
+     "pts": 1.4
+    }
+   },
+   "winner_record": "7-7",
+   "winner_rank": 5,
+   "winner_streak": "L3",
+   "loser_record": "6-8",
+   "loser_rank": 7,
+   "loser_streak": "L4",
+   "winner_bench_crime": {
+    "manager": "The A-Gap A-Team",
+    "benched": "Samaje Perine",
+    "benched_pts": 31.6,
+    "started": "Adonai Mitchell",
+    "started_pts": 0.0,
+    "slot": "FLEX",
+    "gap": 31.6
+   },
+   "loser_bench_crime": {
+    "manager": "CaptainFalcon14",
+    "benched": "Joe Burrow",
+    "benched_pts": 21.48,
+    "started": "Caleb Williams",
+    "started_pts": 7.4,
+    "slot": "QB",
+    "gap": 14.08
+   }
+  }
+ ],
+ "high": {
+  "manager": "Washington Sentinels",
+  "pts": 149.4
+ },
+ "low": {
+  "manager": "CaptainFalcon14",
+  "pts": 107.2
+ },
+ "closest": {
+  "winner": "Washington Sentinels",
+  "winner_pts": 149.4,
+  "loser": "GioMeow",
+  "loser_pts": 138.04,
+  "margin": 11.36,
+  "tie": false,
+  "winner_lineup": {
+   "stars": [
+    {
+     "player": "Garrett Wilson",
+     "slot": "WR",
+     "pts": 25.6
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "slot": "RB",
+     "pts": 24.4
+    }
+   ],
+   "dud": {
+    "player": "Stefon Diggs",
+    "slot": "WR",
+    "pts": 1.7
+   }
+  },
+  "loser_lineup": {
+   "stars": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "slot": "WR",
+     "pts": 27.2
+    },
+    {
+     "player": "Pat Bryant",
+     "slot": "WR",
+     "pts": 27.1
+    }
+   ],
+   "dud": {
+    "player": "Jaylen Warren",
+    "slot": "RB",
+    "pts": 4.1
+   }
+  },
+  "winner_record": "10-4",
+  "winner_rank": 1,
+  "winner_streak": "W4",
+  "loser_record": "10-4",
+  "loser_rank": 2,
+  "loser_streak": "W2",
+  "winner_bench_crime": {
+   "manager": "Washington Sentinels",
+   "benched": "Jakobi Meyers",
+   "benched_pts": 15.6,
+   "started": "Stefon Diggs",
+   "started_pts": 1.7,
+   "slot": "WR",
+   "gap": 13.9
+  },
+  "loser_bench_crime": {
+   "manager": "GioMeow",
+   "benched": "Dak Prescott",
+   "benched_pts": 21.88,
+   "started": "Brock Purdy",
+   "started_pts": 4.64,
+   "slot": "QB",
+   "gap": 17.24
+  }
+ },
+ "blowout": {
+  "winner": "The A-Gap A-Team",
+  "winner_pts": 145.56,
+  "loser": "CaptainFalcon14",
+  "loser_pts": 107.2,
+  "margin": 38.36,
+  "tie": false,
+  "winner_lineup": {
+   "stars": [
+    {
+     "player": "George Pickens",
+     "slot": "WR",
+     "pts": 31.3
+    },
+    {
+     "player": "Ashton Jeanty",
+     "slot": "RB",
+     "pts": 25.7
+    }
+   ],
+   "dud": {
+    "player": "Adonai Mitchell",
+    "slot": "FLEX",
+    "pts": 0.0
+   }
+  },
+  "loser_lineup": {
+   "stars": [
+    {
+     "player": "Isaiah Likely",
+     "slot": "TE",
+     "pts": 22.6
+    },
+    {
+     "player": "Kenneth Walker III",
+     "slot": "RB",
+     "pts": 17.1
+    }
+   ],
+   "dud": {
+    "player": "Parker Washington",
+    "slot": "FLEX",
+    "pts": 1.4
+   }
+  },
+  "winner_record": "7-7",
+  "winner_rank": 5,
+  "winner_streak": "L3",
+  "loser_record": "6-8",
+  "loser_rank": 7,
+  "loser_streak": "L4",
+  "winner_bench_crime": {
+   "manager": "The A-Gap A-Team",
+   "benched": "Samaje Perine",
+   "benched_pts": 31.6,
+   "started": "Adonai Mitchell",
+   "started_pts": 0.0,
+   "slot": "FLEX",
+   "gap": 31.6
+  },
+  "loser_bench_crime": {
+   "manager": "CaptainFalcon14",
+   "benched": "Joe Burrow",
+   "benched_pts": 21.48,
+   "started": "Caleb Williams",
+   "started_pts": 7.4,
+   "slot": "QB",
+   "gap": 14.08
+  }
+ },
+ "bench_crimes": [
+  {
+   "manager": "The A-Gap A-Team",
+   "benched": "Samaje Perine",
+   "benched_pts": 31.6,
+   "started": "Adonai Mitchell",
+   "started_pts": 0.0,
+   "slot": "FLEX",
+   "gap": 31.6
+  },
+  {
+   "manager": "Nfin3sol",
+   "benched": "Khalil Shakir",
+   "benched_pts": 23.3,
+   "started": "Mike Evans",
+   "started_pts": 0.0,
+   "slot": "WR",
+   "gap": 23.3
+  },
+  {
+   "manager": "GioMeow",
+   "benched": "Dak Prescott",
+   "benched_pts": 21.88,
+   "started": "Brock Purdy",
+   "started_pts": 4.64,
+   "slot": "QB",
+   "gap": 17.24
+  }
+ ],
+ "most_bench_pts": {
+  "manager": "GioMeow",
+  "bench_pts": 73.58
+ },
+ "empty_slots": [],
+ "booms": [
+  {
+   "player": "George Pickens",
+   "pts": 31.3,
+   "manager": "The A-Gap A-Team"
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "pts": 27.2,
+   "manager": "GioMeow"
+  },
+  {
+   "player": "Pat Bryant",
+   "pts": 27.1,
+   "manager": "GioMeow"
+  }
+ ],
+ "busts": [
+  {
+   "player": "Tommy Tremble",
+   "pts": -0.1,
+   "manager": "Slavyslav"
+  },
+  {
+   "player": "Saquon Barkley",
+   "pts": 0.0,
+   "manager": "Dumpsterfire007"
+  },
+  {
+   "player": "Zach Charbonnet",
+   "pts": 0.0,
+   "manager": "Dumpsterfire007"
+  }
+ ],
+ "adds": [
+  {
+   "manager": "GioMeow",
+   "player": "Tyrone Tracy Jr.",
+   "via": "free_agent",
+   "pts_this_week": 6.8
+  },
+  {
+   "manager": "Washington Sentinels",
+   "player": "Xavier Restrepo",
+   "via": "free_agent",
+   "pts_this_week": 7.0
+  },
+  {
+   "manager": "Washington Sentinels",
+   "player": "Brian Robinson Jr.",
+   "via": "free_agent",
+   "pts_this_week": 5.2
+  },
+  {
+   "manager": "ZZ2zZzZzZz2ZZ",
+   "player": "Fernando Mendoza",
+   "via": "free_agent",
+   "pts_this_week": 11.24
+  },
+  {
+   "manager": "ZZ2zZzZzZz2ZZ",
+   "player": "Houston Texans",
+   "via": "free_agent",
+   "pts_this_week": 9.0
+  },
+  {
+   "manager": "Washington Sentinels",
+   "player": "Tank Bigsby",
+   "via": "free_agent",
+   "pts_this_week": 13.7
+  },
+  {
+   "manager": "GioMeow",
+   "player": "Brandon Aubrey",
+   "via": "free_agent",
+   "pts_this_week": 8.0
+  }
+ ],
+ "drops": [
+  {
+   "manager": "GioMeow",
+   "player": "Chase Brown"
+  },
+  {
+   "manager": "Washington Sentinels",
+   "player": "Lamar Jackson"
+  },
+  {
+   "manager": "Washington Sentinels",
+   "player": "Chig Okonkwo"
+  },
+  {
+   "manager": "ZZ2zZzZzZz2ZZ",
+   "player": "Anthony Richardson Sr."
+  },
+  {
+   "manager": "ZZ2zZzZzZz2ZZ",
+   "player": "San Francisco 49ers"
+  },
+  {
+   "manager": "Washington Sentinels",
+   "player": "Sione Vaki"
+  },
+  {
+   "manager": "GioMeow",
+   "player": "Eddy Pineiro"
+  },
+  {
+   "manager": "ZZ2zZzZzZz2ZZ",
+   "player": "Jayden Daniels"
+  }
+ ],
+ "trades": [],
+ "got_away": null,
+ "faab_budget": 100,
+ "standings": [
+  {
+   "rank": 1,
+   "manager": "Washington Sentinels",
+   "record": "10-4",
+   "pf": 2175.36,
+   "streak": "W4"
+  },
+  {
+   "rank": 2,
+   "manager": "GioMeow",
+   "record": "10-4",
+   "pf": 2003.74,
+   "streak": "W2"
+  },
+  {
+   "rank": 3,
+   "manager": "Slavyslav",
+   "record": "9-5",
+   "pf": 1981.2,
+   "streak": "W4"
+  },
+  {
+   "rank": 4,
+   "manager": "ZZ2zZzZzZz2ZZ",
+   "record": "8-6",
+   "pf": 2063.84,
+   "streak": "W3"
+  },
+  {
+   "rank": 5,
+   "manager": "The A-Gap A-Team",
+   "record": "7-7",
+   "pf": 2141.08,
+   "streak": "L3"
+  },
+  {
+   "rank": 6,
+   "manager": "Nfin3sol",
+   "record": "7-7",
+   "pf": 2133.82,
+   "streak": "L1"
+  },
+  {
+   "rank": 7,
+   "manager": "CaptainFalcon14",
+   "record": "6-8",
+   "pf": 2035.26,
+   "streak": "L4"
+  },
+  {
+   "rank": 8,
+   "manager": "Dumpsterfire007",
+   "record": "5-9",
+   "pf": 1859.36,
+   "streak": "L4"
+  },
+  {
+   "rank": 9,
+   "manager": "Eman8771",
+   "record": "5-9",
+   "pf": 1752.86,
+   "streak": "W1"
+  },
+  {
+   "rank": 10,
+   "manager": "challeywalley666",
+   "record": "3-11",
+   "pf": 1843.64,
+   "streak": "L2"
+  }
+ ],
+ "movers": [],
+ "upsets": [],
+ "power_rankings": [
+  {
+   "power_rank": 1,
+   "manager": "Washington Sentinels",
+   "record": "10-4",
+   "all_play": "77-48",
+   "last3_all_play": "25-2",
+   "power_score": 75.1,
+   "pf": 2175.36,
+   "pa": 1984.68,
+   "luck": 1.4
+  },
+  {
+   "power_rank": 2,
+   "manager": "The A-Gap A-Team",
+   "record": "7-7",
+   "all_play": "82-44",
+   "last3_all_play": "17-10",
+   "power_score": 69.6,
+   "pf": 2141.08,
+   "pa": 2097.44,
+   "luck": -2.1
+  },
+  {
+   "power_rank": 3,
+   "manager": "Nfin3sol",
+   "record": "7-7",
+   "all_play": "79-47",
+   "last3_all_play": "16-11",
+   "power_score": 67.1,
+   "pf": 2133.82,
+   "pa": 2047.04,
+   "luck": -1.8
+  },
+  {
+   "power_rank": 4,
+   "manager": "Slavyslav",
+   "record": "9-5",
+   "all_play": "61-65",
+   "last3_all_play": "23-4",
+   "power_score": 64.0,
+   "pf": 1981.2,
+   "pa": 1884.9,
+   "luck": 2.2
+  },
+  {
+   "power_rank": 5,
+   "manager": "ZZ2zZzZzZz2ZZ",
+   "record": "8-6",
+   "all_play": "70-55",
+   "last3_all_play": "16-11",
+   "power_score": 62.6,
+   "pf": 2063.84,
+   "pa": 1983.6,
+   "luck": 0.2
+  },
+  {
+   "power_rank": 6,
+   "manager": "GioMeow",
+   "record": "10-4",
+   "all_play": "67-57",
+   "last3_all_play": "12-15",
+   "power_score": 57.3,
+   "pf": 2003.74,
+   "pa": 1919.06,
+   "luck": 2.4
+  },
+  {
+   "power_rank": 7,
+   "manager": "CaptainFalcon14",
+   "record": "6-8",
+   "all_play": "62-62",
+   "last3_all_play": "5-22",
+   "power_score": 48.7,
+   "pf": 2035.26,
+   "pa": 2034.12,
+   "luck": -1.0
+  },
+  {
+   "power_rank": 8,
+   "manager": "Dumpsterfire007",
+   "record": "5-9",
+   "all_play": "50-76",
+   "last3_all_play": "8-19",
+   "power_score": 44.0,
+   "pf": 1859.36,
+   "pa": 1946.12,
+   "luck": -0.6
+  },
+  {
+   "power_rank": 9,
+   "manager": "Eman8771",
+   "record": "5-9",
+   "all_play": "40-86",
+   "last3_all_play": "10-17",
+   "power_score": 40.4,
+   "pf": 1752.86,
+   "pa": 1917.92,
+   "luck": 0.6
+  },
+  {
+   "power_rank": 10,
+   "manager": "challeywalley666",
+   "record": "3-11",
+   "all_play": "39-87",
+   "last3_all_play": "3-24",
+   "power_score": 34.1,
+   "pf": 1843.64,
+   "pa": 2175.28,
+   "luck": -1.3
+  }
+ ],
+ "next_week_card": null,
+ "next_week_others": null,
+ "awards": {
+  "boom": {
+   "player": "George Pickens",
+   "pts": 31.3,
+   "manager": "The A-Gap A-Team"
+  },
+  "dud": {
+   "player": "Tommy Tremble",
+   "pts": -0.1,
+   "manager": "Slavyslav"
+  },
+  "bench_crime": {
+   "manager": "The A-Gap A-Team",
+   "benched": "Samaje Perine",
+   "benched_pts": 31.6,
+   "started": "Adonai Mitchell",
+   "started_pts": 0.0,
+   "slot": "FLEX",
+   "gap": 31.6
+  },
+  "most_active": {
+   "manager": "Washington Sentinels",
+   "moves": 3
+  }
+ },
+ "lore": {
+  "season_high": {
+   "manager": "Washington Sentinels",
+   "pts": 222.76,
+   "week": 12
+  },
+  "season_low": {
+   "manager": "Dumpsterfire007",
+   "pts": 81.92,
+   "week": 5
+  },
+  "luckiest": {
+   "power_rank": 6,
+   "manager": "GioMeow",
+   "record": "10-4",
+   "all_play": "67-57",
+   "last3_all_play": "12-15",
+   "power_score": 57.3,
+   "pf": 2003.74,
+   "pa": 1919.06,
+   "luck": 2.4
+  },
+  "unluckiest": {
+   "power_rank": 2,
+   "manager": "The A-Gap A-Team",
+   "record": "7-7",
+   "all_play": "82-44",
+   "last3_all_play": "17-10",
+   "power_score": 69.6,
+   "pf": 2141.08,
+   "pa": 2097.44,
+   "luck": -2.1
+  },
+  "schedule_victim": {
+   "power_rank": 10,
+   "manager": "challeywalley666",
+   "record": "3-11",
+   "all_play": "39-87",
+   "last3_all_play": "3-24",
+   "power_score": 34.1,
+   "pf": 1843.64,
+   "pa": 2175.28,
+   "luck": -1.3
+  },
+  "hot_streak": {
+   "manager": "Washington Sentinels",
+   "streak": "W4"
+  },
+  "cold_streak": {
+   "manager": "CaptainFalcon14",
+   "streak": "L4"
+  }
+ },
+ "playoff_teams": 4,
+ "playoff_race": null,
+ "bracket": [
+  {
+   "round": 1,
+   "a": "Washington Sentinels",
+   "b": "ZZ2zZzZzZz2ZZ",
+   "winner": "Washington Sentinels",
+   "place": null
+  },
+  {
+   "round": 1,
+   "a": "GioMeow",
+   "b": "Slavyslav",
+   "winner": "GioMeow",
+   "place": null
+  },
+  {
+   "round": 2,
+   "a": "Washington Sentinels",
+   "b": "GioMeow",
+   "winner": "Washington Sentinels",
+   "place": 1
+  },
+  {
+   "round": 2,
+   "a": "ZZ2zZzZzZz2ZZ",
+   "b": "Slavyslav",
+   "winner": "Slavyslav",
+   "place": 3
+  }
+ ],
+ "champion": {
+  "manager": "Washington Sentinels",
+  "runner_up": "GioMeow"
+ },
+ "last_strip_poses": [
+  "reading",
+  "bench",
+  "trophy"
+ ],
+ "edition_date": "2026-12-30",
+ "edition": {
+  "theme": "newyear",
+  "label": "Championship Extra!",
+  "playoff": {
+   "phase": "champion",
+   "label": "Championship Extra!"
+  }
+ },
+ "used_pun_names": [
+  "Aaron Rodgers Roger That",
+  "Allen Key Turns the Lock",
+  "Ashton Jeanty Feast",
+  "Ashton Jeanty Genes",
+  "Bench Press Conference",
+  "Bijan-gone Robinson",
+  "Blake Corum Quorum",
+  "Bo Nix Mix",
+  "Bo Nix Picks",
+  "Bowers of Strength",
+  "Brenton Strange Brew",
+  "Brian Thomas Tank",
+  "Brock Bowers And Arrows",
+  "Brock Purdy Penny",
+  "Brock Purdy Please",
+  "Brock Purdy Plum Pudding",
+  "Bryce Young at Heart",
+  "C.J. Stroud Strudel",
+  "Caleb Williams Sleighed It",
+  "CaptainFalcon14 clipped its own wings",
+  "CaptainFalcon14 lost altitude",
+  "CaptainFalcon14 the Unbeaten",
+  "CeeDee Lamb Chop",
+  "CeeDee Lamb Cornucopia",
+  "Challey Walleye Hooks It",
+  "challeywalley666 reeled one in",
+  "challeywalley666 stuck in the shallows",
+  "challeywalley666 the Winless",
+  "challeywalley666 took the bait",
+  "challeywalley666 was left high and dry",
+  "Chase Stokes the Fire",
+  "Chris Olave Branch",
+  "Christian McCaffrey Cake",
+  "Chuba Hubbard Cupboard",
+  "Chuba Hubbard Rhubarb",
+  "Chuba Hubbard Stocking Stuffer",
+  "Chubba Missile Crisis",
+  "Chubba Missile Crisis Hubbard",
+  "Collins Dictionary",
+  "D'Andre Swift Justice",
+  "Dak Prescott Pie",
+  "Dalton Kincaid Kaper",
+  "Dalton Schultz Happens",
+  "Derrick KING Henry",
+  "Devaughn Vele Ton",
+  "DeVonta Smith Hammer Time",
+  "DK Metcalf Detector",
+  "Drake London Bridges",
+  "Drake Maye Day",
+  "Drake Maye Haunts the Sentinels",
+  "Dumpsterfire007 burned bright",
+  "Dumpsterfire007 scorched the scoreboard",
+  "Dumpsterfire007 smoldered",
+  "Dumpsterfire007 the Phoenix",
+  "Eman8771 left points on the shelf",
+  "Eman8771 Maye Day Win",
+  "Eman8771 the Rising",
+  "Emanuel Wilson Nothing",
+  "Emmett Johnson Free Lunch",
+  "Flying again",
+  "George Kittle Sat Still",
+  "George Pickens Up the Pace",
+  "GioMeow Burns a Fifth Life",
+  "GioMeow clawed out a win",
+  "GioMeow landed on its feet",
+  "GioMeow lost its first-place perch",
+  "GioMeow Mews the Day",
+  "GioMeow pounced on first",
+  "GioMeow Pounces on Second Place",
+  "GioMeow purred",
+  "GioMeow Roars, Nobody Else Purrs",
+  "GioMeow the Roaring",
+  "Golden Opportunity for Eman8771",
+  "Isaiah Likely Story",
+  "Ja'Marr Chase The Dream",
+  "Jadarian Price Tag",
+  "Jahmyr Gibbs Flurry",
+  "Jahmyr Gibbs Me a Gift",
+  "Jahmyr Gibbs Stuffing",
+  "Jakobi Meyers Briefly",
+  "Jam-Ar Gibbs And Takes",
+  "James Cook Book",
+  "Jameson Williams Gobbler",
+  "Jared Goff Gift Wrap",
+  "Javonte Williams Sonoma",
+  "Javonte Williams Wonderland",
+  "Jaxon Smith-Njigba Jamboree",
+  "Jaxon Smith-Njigba Jig",
+  "Jaxon Smith-Njigba Ninja",
+  "Joe Burrow Rabbit Hole",
+  "Joe Burrow The Boat",
+  "Jordan Love Letter",
+  "Jordan Love Potion",
+  "Jordan Love Story",
+  "Josh Allen Wrench",
+  "Josh Jacobs Ladder",
+  "Kayshon Boutte Of Doom",
+  "Kenneth Walker Texas Ranger",
+  "Kenyon Sad-iq Sadiq",
+  "Khalil Shakir Of Duty",
+  "Kirk Cousins Once Removed",
+  "Luther's Lair Burden",
+  "Mack Hollins Back",
+  "Matthew Golden Ticket",
+  "Mayer of Slavyslav",
+  "Michael Pittman Stays Put",
+  "Michael Wilson Be Wild",
+  "Mind the A-Gap",
+  "Nfin3sol could not find a solution",
+  "Nfin3sol Finds the Solution",
+  "Nfin3sol found the solution",
+  "Nfin3sol Plays the Pollard",
+  "Nfin3sol the Steady",
+  "Parker Washington Post",
+  "Quinshon Judkins Day",
+  "Rivet and the Pitts Stop",
+  "Rivet Carves the Turkey",
+  "Rivet Counts Four Wins",
+  "Rivet Falls Back",
+  "Rivet Gets a Fist Pump",
+  "Rivet Ghost Writes the Week",
+  "Rivet Guards the Bracket",
+  "Rivet Guards the Gate",
+  "Rivet Meets the Snow Plow",
+  "Rivet Rakes the Leaves",
+  "Rivet Skates on Thin Ice",
+  "RJ Harvey Nichols",
+  "Rome Odunze Roams Free",
+  "Sam LaPorta Pasta",
+  "Sentinels Hold the Frozen Fort",
+  "Sentinels Keep Watch as Four Advance",
+  "Sentinels Rake In First; GioMeow Lands Flat",
+  "Sentinels Retake the Watchtower",
+  "Sentinels Ring the Bowers",
+  "Sentinels Stand Guard Over First",
+  "Slavy Jefferson Airplane",
+  "Slavyslav Slays on Jefferson's Wings",
+  "Slavyslav Slays the Night",
+  "Slavyslav Slays While GioMeow Stays Put",
+  "Slavyslav the Hoarder",
+  "Smith-Njigba Jingle Bell Rock",
+  "Stroud and Proud",
+  "Tee Higgins Boson",
+  "Tee Higgins Trims the Tree",
+  "Tee Shirt Higgins",
+  "Tetairoa McMillan Dollar",
+  "Tetairoa McMillan Happy Meal",
+  "The A-Gap A-Team came together like a plan",
+  "The A-Gap A-Team fell into the gap",
+  "The A-Gap A-Team filled in the gaps",
+  "The A-Gap A-Team found a gap",
+  "The A-Gap A-Team left the gap wide open",
+  "The A-Gap A-Team the Gapped",
+  "Tony Pollard Pollen Count",
+  "Tucker Kraft Dinner",
+  "Tyler Higbee Jeebies",
+  "Tyler Shough Enough",
+  "Tyler Shough Thing",
+  "Walker on the Wild Side",
+  "Walker Takes Flight",
+  "Warren Gets the Cat's Tail",
+  "Washington Sentinels left their post",
+  "Washington Sentinels stand guard",
+  "Washington Sentinels stood guard",
+  "Washington Sentinels stood its ground",
+  "Washington Sentinels the Vigilant",
+  "Washington Sentinels were relieved of first place",
+  "Watson Rise and Shine",
+  "Watson Wakes the Sleepers",
+  "Xavier Worthy Of Better",
+  "Zay Flowers Vase",
+  "ZZ2zZzZzZz2ZZ could have napped",
+  "ZZ2zZzZzZz2ZZ hit the snooze button",
+  "ZZ2zZzZzZz2ZZ is sleeping on the job",
+  "ZZ2zZzZzZz2ZZ set a louder alarm",
+  "ZZ2zZzZzZz2ZZ snoozed from #3 to #5",
+  "ZZ2zZzZzZz2ZZ stayed wide awake",
+  "ZZ2zZzZzZz2ZZ the Sleepless",
+  "ZZ2zZzZzZz2ZZ Wakes Up Late",
+  "ZZ2zZzZzZz2ZZ was wide awake",
+  "ZZ2zZzZzZz2ZZ woke up in time"
+ ]
+}
